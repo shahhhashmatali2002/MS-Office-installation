@@ -1,0 +1,5 @@
+First open CMD run as administrator
+cd path/MS Office
+
+then run this command
+setup.exe/configure Configuration.xml
